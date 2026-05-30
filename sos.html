@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Emergency</title>
+  <div class="hospital" onclick="showDetails('City Hospital')">
+  <span><i class="fa-solid fa-hospital"></i> City Hospital - 2 km</span>
+  <button class="icon-btn"><i class="fa-solid fa-phone"></i></button>
+  <button class="emergency-btn">
+  <i class="fa-solid fa-truck-medical"></i> Ambulance
+</button>
+
+<button class="emergency-btn">
+  <i class="fa-solid fa-shield-halved"></i> Police
+</button>
+<button class="back-btn" onclick="goBack()">
+  <i class="fa-solid fa-arrow-left"></i> Back
+</button>
+</div>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+  <h2>📍 Location & Nearby Hospitals</h2>
+  <p id="locationText">Fetching location...</p>
+
+  <!-- Hospitals -->
+  <div class="hospital" onclick="showDetails('City Hospital')">
+    City Hospital - 2 km
+  </div>
+
+  <div class="hospital" onclick="showDetails('Apollo Clinic')">
+    Apollo Clinic - 3.5 km
+  </div>
+
+  <!-- Details -->
+  <div id="detailsBox" class="card hidden">
+    <h3>Hospital Details</h3>
+    <p id="hospitalDetails"></p>
+  </div>
+
+  <!-- First Aid -->
+  <div class="card">
+    <h3>🩺 First Aid Tips</h3>
+    <p>Bleeding → Apply pressure</p>
+    <p>Fainting → Lay flat, raise legs</p>
+    <p>Fever → Drink fluids & rest</p>
+  </div>
+
+  <!-- Emergency Numbers -->
+  <div class="card">
+    <h3>📞 Emergency Numbers</h3>
+    <button onclick="callNumber('112')">🚑 Ambulance</button>
+    <button onclick="callNumber('100')">👮 Police</button>
+  </div>
+
+  <!-- Language -->
+  <div class="card">
+    <h3>🌐 Language</h3>
+    <select>
+      <option>English</option>
+      <option>Hindi</option>
+      <option>Kannada</option>
+    </select>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

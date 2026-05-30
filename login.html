@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Tourist Medicare Assist - Login</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#E6FFFA,#F8FFFE);
+}
+
+.container{
+    width:90%;
+    max-width:400px;
+}
+
+.login-card{
+    background:white;
+    padding:40px;
+    border-radius:25px;
+    box-shadow:0 15px 35px rgba(0,0,0,0.1);
+    text-align:center;
+}
+
+.logo{
+    font-size:2rem;
+    font-weight:700;
+    color:#0F766E;
+    margin-bottom:10px;
+}
+
+.subtitle{
+    color:#6B7280;
+    font-size:0.95rem;
+    margin-bottom:30px;
+}
+
+.input-group{
+    text-align:left;
+    margin-bottom:20px;
+}
+
+label{
+    display:block;
+    margin-bottom:8px;
+    font-weight:500;
+    color:#374151;
+}
+
+input{
+    width:100%;
+    padding:14px;
+    border:2px solid #D1FAE5;
+    border-radius:12px;
+    font-size:1rem;
+    outline:none;
+}
+
+input:focus{
+    border-color:#14B8A6;
+}
+
+.btn{
+    width:100%;
+    padding:15px;
+    background:#0F766E;
+    color:white;
+    border:none;
+    border-radius:12px;
+    font-size:1rem;
+    font-weight:600;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.btn:hover{
+    transform:translateY(-2px);
+}
+
+.otp-box{
+    margin-top:15px;
+}
+
+.note{
+    margin-top:20px;
+    color:#6B7280;
+    font-size:0.85rem;
+}
+
+</style>
+</head>
+<body>
+
+<div class="container">
+
+    <div class="login-card">
+
+        <h1 class="logo">🌍 Tourist Medicare Assist</h1>
+
+        <p class="subtitle">
+            Login securely with your mobile number
+        </p>
+
+        <div class="input-group">
+            <label>Mobile Number</label>
+            <input type="tel" placeholder="+91 Enter Mobile Number">
+        </div>
+
+        <button class="btn">Send OTP</button>
+
+        <div class="otp-box">
+            <div class="input-group">
+                <label>Enter OTP</label>
+                <input type="text" placeholder="Enter OTP">
+            </div>
+
+            <a href="profile-setup.html" class="btn">Verify & Login</a>
+        </div>
+
+        <p class="note">
+            By continuing, you agree to the Terms & Conditions.
+        </p>
+
+    </div>
+
+</div>
+
+</body>
+</html>

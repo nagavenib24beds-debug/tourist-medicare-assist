@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Travel Profile Setup</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    min-height:100vh;
+    background:linear-gradient(135deg,#FFF9F4,#F3FFFD);
+    padding:40px 20px;
+}
+
+.container{
+    max-width:750px;
+    margin:auto;
+}
+
+.header{
+    text-align:center;
+    margin-bottom:30px;
+}
+
+.header h1{
+    color:#0F766E;
+    font-size:2.2rem;
+}
+
+.header p{
+    color:#6B7280;
+    margin-top:10px;
+}
+
+.card{
+    background:white;
+    border-radius:30px;
+    padding:35px;
+    box-shadow:0 15px 35px rgba(0,0,0,0.08);
+}
+
+.row{
+    display:flex;
+    gap:15px;
+    margin-bottom:20px;
+}
+
+.row .field{
+    flex:1;
+}
+
+.field{
+    margin-bottom:20px;
+}
+
+label{
+    display:block;
+    margin-bottom:8px;
+    font-weight:500;
+    color:#374151;
+}
+
+input,select,textarea{
+    width:100%;
+    padding:14px;
+    border:2px solid #E5E7EB;
+    border-radius:14px;
+    outline:none;
+    font-size:0.95rem;
+}
+
+input:focus,
+select:focus,
+textarea:focus{
+    border-color:#0F766E;
+}
+
+textarea{
+    resize:none;
+    height:90px;
+}
+
+.btn{
+    width:100%;
+    padding:16px;
+    border:none;
+    border-radius:16px;
+    background:#0F766E;
+    color:white;
+    font-size:1rem;
+    font-weight:600;
+    cursor:pointer;
+}
+
+.btn:hover{
+    opacity:0.95;
+}
+
+.travel-badge{
+    text-align:center;
+    margin-bottom:25px;
+    font-size:3rem;
+}
+
+@media(max-width:768px){
+    .row{
+        flex-direction:column;
+    }
+}
+
+</style>
+</head>
+<body>
+
+<div class="container">
+
+    <div class="header">
+        <h1>Welcome Traveler ✈️</h1>
+        <p>Create your healthcare profile for safer journeys.</p>
+    </div>
+
+    <div class="card">
+
+        <div class="travel-badge">🌍</div>
+
+        <div class="row">
+            <div class="field">
+                <label>First Name</label>
+                <input type="text" placeholder="Enter First Name">
+            </div>
+
+            <div class="field">
+                <label>Last Name</label>
+                <input type="text" placeholder="Enter Last Name">
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="field">
+                <label>Date of Birth</label>
+                <input type="date">
+            </div>
+
+            <div class="field">
+                <label>Gender</label>
+                <select>
+                    <option>Select Gender</option>
+                    <option>Male</option>
+                    <option>Female</option>
+                    <option>Other</option>
+                </select>
+            </div>
+        </div>
+
+        <div class="field">
+            <label>Email Address</label>
+            <input type="email" placeholder="Enter Email">
+        </div>
+
+        <div class="field">
+            <label>Nationality</label>
+            <input type="text" placeholder="Enter Nationality">
+        </div>
+
+        <div class="field">
+            <label>Blood Group</label>
+            <select>
+                <option>Select Blood Group</option>
+                <option>A+</option>
+                <option>A-</option>
+                <option>B+</option>
+                <option>B-</option>
+                <option>AB+</option>
+                <option>AB-</option>
+                <option>O+</option>
+                <option>O-</option>
+            </select>
+        </div>
+
+        <div class="field">
+            <label>Emergency Contact Number</label>
+            <input type="tel" placeholder="Enter Emergency Contact">
+        </div>
+
+        <div class="field">
+            <label>Known Allergies</label>
+            <textarea placeholder="Mention allergies if any"></textarea>
+        </div>
+
+        <div class="field">
+            <label>Medical Conditions</label>
+            <textarea placeholder="Mention existing medical conditions"></textarea>
+        </div>
+
+      <a href="location-permission.html" class="btn">
+    Continue Journey →
+</a>
+
+    </div>
+
+</div>
+
+</body>
+</html>

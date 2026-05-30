@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Enable Location</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Outfit',sans-serif;
+}
+
+body{
+height:100vh;
+background:linear-gradient(135deg,#0B132B,#1C2541);
+display:flex;
+justify-content:center;
+align-items:center;
+color:white;
+}
+
+.card{
+width:90%;
+max-width:450px;
+background:#1C2541;
+padding:40px;
+border-radius:25px;
+text-align:center;
+box-shadow:0 0 25px rgba(91,192,190,0.3);
+}
+
+.icon{
+font-size:70px;
+margin-bottom:20px;
+}
+
+h1{
+margin-bottom:15px;
+}
+
+p{
+line-height:1.7;
+color:#d1d5db;
+margin-bottom:30px;
+}
+
+button{
+width:100%;
+padding:15px;
+border:none;
+border-radius:15px;
+background:#5BC0BE;
+font-size:16px;
+font-weight:600;
+cursor:pointer;
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+
+<div class="icon">📍</div>
+
+<h1>Enable Location</h1>
+
+<p>
+Tourist Medicare Assist uses your location
+to find nearby hospitals, doctors,
+pharmacies and emergency services.
+</p>
+
+<button onclick="window.location.href='dashboard.html'">
+Enable Location
+</button>
+
+</div>
+
+</body>
+</html>
